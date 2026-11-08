@@ -530,8 +530,9 @@ latest_posts:
 </p>
 
 <p>
-  My research interests lie in Scientific Machine Learning for modeling, forecasting, and state estimation of fluid flows across kinetic and continuum regimes.
-  I am particularly interested in treating physical fields as visual data and using techniques from computer vision and image processing to capture their structure and dynamics.
+  My research focuses on accurate and efficient simulation, forecasting, and state estimation of kinetic systems using ML/DL.
+  In particular, I'm interested in treating physical fields as visual data and adapting techniques from computer vision and image processing
+  to capture their structure and dynamics.
 </p>
 
 <p class="profile-links">
