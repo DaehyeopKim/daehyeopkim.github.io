@@ -38,6 +38,7 @@ latest_posts:
 </p>
 
 <p class="profile-links">
+  <a href="/assets/pdf/Daehyeop_Kim_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
   <a href="mailto:2012abcd@snu.ac.kr">Email</a>
   <a href="https://www.linkedin.com/in/daehyeop-kim-41536530a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   <a href="https://github.com/DaehyeopKim" target="_blank" rel="noopener noreferrer">GitHub</a>
