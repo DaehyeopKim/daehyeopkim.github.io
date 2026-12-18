@@ -21,13 +21,21 @@ def publications():
         citation = bibtexparser.bibdatabase.BibDatabase()
         citation.entries = [{
             key: value for key, value in entry.items()
-            if key not in {"website", "preview", "abstract", "bibtex_show", "selected", "hidden", "equal_first", "website_pending"}
+            if key not in {
+                "website", "preview", "abstract", "bibtex_show", "selected",
+                "hidden", "equal_first", "corresponding_authors", "website_pending",
+            }
         }]
         authors = []
         equal_first = int(entry.get("equal_first", 0))
+        corresponding_authors = entry.get("corresponding_authors", "").split(" and ")
         for index, author in enumerate(entry["author"].split(" and ")):
             name = " ".join(reversed(author.split(", ")))
-            authors.append({"name": name.rstrip("*"), "equal": index < equal_first or name.endswith("*")})
+            authors.append({
+                "name": name.rstrip("*"),
+                "equal": index < equal_first or name.endswith("*"),
+                "corresponding": author in corresponding_authors,
+            })
         abstract = entry.get("abstract", "").replace("{", "").replace("}", "").removeprefix("TL;DR: ")
         sentences = re.split(r"(?<=[.?!])\s+", abstract, maxsplit=1)
         yield {

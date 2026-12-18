@@ -18,7 +18,7 @@
             {% if title_url %}<a href="{{ title_url }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
           </div>
           <div class="author">
-            {% for author in paper.authors %}{% if not forloop.first %}, {% if forloop.last %}and {% endif %}{% endif %}{% if author.name == "Daehyeop Kim" %}<em>{{ author.name }}</em>{% else %}{{ author.name }}{% endif %}{% if author.equal %}<sup>*</sup>{% endif %}{% endfor %}
+            {% for author in paper.authors %}{% if not forloop.first %}, {% if forloop.last %}and {% endif %}{% endif %}{% if author.name == "Daehyeop Kim" %}<em>{{ author.name }}</em>{% else %}{{ author.name }}{% endif %}{% if author.equal %}<sup>*</sup>{% endif %}{% if author.corresponding %}<sup title="Corresponding author">†</sup>{% endif %}{% endfor %}
           </div>
           <div class="periodical"><em>{% if paper.booktitle %}In {{ paper.booktitle }}{% else %}{{ paper.journal }}{% endif %}</em>, {{ paper.year }}</div>
           <div class="links">
