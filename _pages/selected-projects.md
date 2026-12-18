@@ -17,7 +17,8 @@ nav_order: 5
     </p>
     <p class="experience-note">Developing an AI-assisted family communication app to bridge generational divides through shared memories. Leading backend development and deployment, customizing Graphiti for a temporally evolving family knowledge graph, and designing workers to reduce response latency.</p>
     <p class="experience-team">
-      *Coworkers: <a href="https://jangha-lee.github.io/" target="_blank" rel="noopener noreferrer">Jangha Lee</a>, Junha Ham, Jeongah Hong
+      *Coworkers: <a href="https://jangha-lee.github.io/" target="_blank" rel="noopener noreferrer">Jangha Lee</a>,
+      <a href="https://junhaham.github.io/" target="_blank" rel="noopener noreferrer">Junha Ham</a>, Jeongah Hong
     </p>
   </li>
   <li>
