@@ -39,5 +39,8 @@ nav_order: 5
       <span class="experience-meta">Seoul, Jun–Aug 2026</span>
     </p>
     <p class="experience-note">4th of 186 teams. PromptMR+ reconstruction with data augmentation and memory/time optimizations on a GTX 1080.</p>
+    <p class="experience-team">
+      *Coworkers: <a href="https://www.linkedin.com/in/jeongmin-shin-331062325?trk=contact-info" target="_blank" rel="noopener noreferrer">Jeongmin Shin</a>
+    </p>
   </li>
 </ul>
