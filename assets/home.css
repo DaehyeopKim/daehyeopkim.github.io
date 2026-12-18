@@ -1,19 +1,17 @@
-@import url("fonts/handwriting.css");
-
 :root {
   --dh-ink: #152d4b;
   --dh-muted: #405879;
   --dh-accent: #ad4c1b;
   --dh-line: #b6c8df;
   --dh-panel: #e1ebf8;
-  font: 19px/1.45 "Patrick Hand", "Ink Free", cursive;
+  --dh-sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font: 19px/1.45 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
   background: white;
 }
 
 * { box-sizing: border-box; }
 body { margin: 0; }
 main { max-width: 930px; margin: 2.5rem auto; padding: 0 1rem; }
-h1, h2, .title { font-family: Kalam, "Ink Free", cursive; }
 h1, p { margin: 0 0 1rem; }
 button { font: inherit; cursor: pointer; }
 .profile { float: right; margin-left: 1.5rem; }
@@ -30,6 +28,19 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.75rem; }
 }
 
 .news p, .post-header p { margin-bottom: 0; }
+
+.post-header .desc,
+article > .profile .more-info,
+.home-sections h2,
+.home-sections .news th,
+.home-sections li,
+.profile-links,
+.publication-note,
+.publication-toggle button,
+.publication-panel .links .btn,
+.publication-tldr {
+  font-family: var(--dh-sans);
+}
 
 .post {
   color: var(--dh-ink);
