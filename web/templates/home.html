@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daehyeop Kim</title>
+  <meta name="author" content="Daehyeop Kim">
+  <meta name="description" content="Undergraduate researcher interested in Computer Graphics and Scientific Machine Learning.">
+  <link rel="canonical" href="https://daehyeopkim.github.io/">
+  <link rel="stylesheet" href="/assets/home.css">
+  <script defer src="/assets/home.js"></script>
+</head>
+<body>
+<main class="post">
+  <header class="post-header">
+    <h1 class="post-title">Daehyeop Kim</h1>
+    <p class="desc">{{ about.subtitle }}</p>
+  </header>
+  <article>
+    <div class="profile">
+      <video src="/assets/img/{{ about.profile.image }}" aria-label="Daehyeop Kim" autoplay loop muted playsinline></video>
+      <div class="more-info">{{ about.profile.more_info|safe }}</div>
+    </div>
+    {{ about.html|safe }}
+    <div class="home-sections">
+      <h2 id="news">News</h2>
+      <div class="news">
+        <table>
+          {% for item in news %}
+          <tr>
+            <th scope="row">{{ item.date|date:"M Y" }}</th>
+            <td>{{ item.html|safe }}</td>
+          </tr>
+          {% empty %}
+          <tr><td>No news so far...</td></tr>
+          {% endfor %}
+        </table>
+      </div>
+      <h2 id="publications">Publications</h2>
+      <div class="publication-toolbar">
+        <p class="publication-note">(* denotes equal contribution)</p>
+        <div class="publication-toggle" role="group" aria-label="Publication filter">
+          <button type="button" data-filter="selected" aria-pressed="true">Selected</button>
+          <button type="button" data-filter="all" aria-pressed="false">All Publications</button>
+        </div>
+      </div>
+      {% include "papers.html" %}
+      {% for section in sections %}
+        <h2 id="{{ section.title|slugify }}">{{ section.title }}</h2>
+        {{ section.html|safe }}
+      {% endfor %}
+    </div>
+  </article>
+</main>
+<button class="back-top" aria-label="Back to top" hidden>↑</button>
+</body>
+</html>

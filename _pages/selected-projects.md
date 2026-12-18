@@ -10,10 +10,26 @@ nav_order: 5
 <ul class="experience-list">
   <li>
     <p class="experience-role">
-      <strong>TalkDock</strong>
-      <span class="experience-meta">Backend Lead, Seoul, Sep 2026–Present</span>
+      <strong><a href="https://github.com/snuhcs-course/swpp-2026-project-team-12" target="_blank" rel="noopener noreferrer">
+        <img class="talkdock-icon" src="/assets/img/talkdock.png" alt="" width="24" height="24">TalkDock
+      </a></strong>
+      <span class="experience-meta">Backend Lead, Seoul, Sep 2026–Dec 2027</span>
     </p>
     <p class="experience-note">Developing an AI-assisted family communication app to bridge generational divides through shared memories. Leading backend development and deployment, customizing Graphiti for a temporally evolving family knowledge graph, and designing workers to reduce response latency.</p>
+    <p class="experience-team">
+      *Coworkers: <a href="https://jangha-lee.github.io/" target="_blank" rel="noopener noreferrer">Jangha Lee</a>, Junha Ham, Jeongah Hong
+    </p>
+  </li>
+  <li>
+    <p class="experience-role">
+      <strong><a href="/projects/noa/">NOA — Educational VR Puzzle Game</a></strong>
+      <span class="experience-meta">Room &amp; Narrative Design, Seoul, Sep–Dec 2026</span>
+    </p>
+    <p class="experience-note">Designed puzzles for the 3D reconstruction room, developed the storyline, and wrote narration that connects the puzzles to concepts from SNU VR course.</p>
+    <p class="experience-team">
+      *Coworkers: Wonjun Choi, HeeGyeong Song,
+      <a href="https://www.linkedin.com/in/seongyeop-kim-061b432b4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">Seongyeop Kim</a>
+    </p>
   </li>
   <li>
     <p class="experience-role">

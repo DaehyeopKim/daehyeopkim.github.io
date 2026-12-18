@@ -1,0 +1,49 @@
+<div class="publication-panel">
+  <ol class="bibliography">
+    {% for paper in papers %}
+    <li id="{{ paper.ID }}" {% if paper.selected != "true" %}data-unselected hidden{% endif %}>
+      <div class="row">
+        <div class="abbr">
+          {% if paper.preview %}
+            {% if paper.video %}
+              <video class="preview" src="/assets/img/publication_preview/{{ paper.preview }}" aria-label="{{ paper.title }}" autoplay muted loop playsinline></video>
+            {% else %}
+              <img class="preview" src="/assets/img/publication_preview/{{ paper.preview }}" alt="{{ paper.title }}">
+            {% endif %}
+          {% endif %}
+        </div>
+        <div class="details">
+          <div class="title">
+            {% firstof paper.url paper.website as title_url %}
+            {% if title_url %}<a href="{{ title_url }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
+          </div>
+          <div class="author">
+            {% for author in paper.authors %}{% if not forloop.first %}, {% if forloop.last %}and {% endif %}{% endif %}{% if author.name == "Daehyeop Kim" %}<em>{{ author.name }}</em>{% else %}{{ author.name }}{% endif %}{% if author.equal %}<sup>*</sup>{% endif %}{% endfor %}
+          </div>
+          <div class="periodical"><em>{% if paper.booktitle %}In {{ paper.booktitle }}{% else %}{{ paper.journal }}{% endif %}</em>, {{ paper.year }}</div>
+          <div class="links">
+            {% if paper.arxiv %}<a class="btn" href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>{% endif %}
+            {% if paper.url %}<a class="btn" href="{{ paper.url }}" target="_blank" rel="noopener">OpenReview</a>{% endif %}
+            {% if paper.website %}
+              <a class="btn" href="{{ paper.website }}" target="_blank" rel="noopener">Website</a>
+            {% elif paper.website_pending == "true" %}
+              <span class="pending">WEBSITE (coming soon)</span>
+            {% endif %}
+            {% if paper.bibtex_show == "true" %}<button class="btn" aria-expanded="false" aria-controls="bib-{{ paper.ID }}">Bib</button>{% endif %}
+          </div>
+          {% if paper.summary %}
+          <div class="publication-tldr">
+            <strong>TL;DR:</strong> {{ paper.summary }}
+            {% if paper.rest %}
+              <span id="more-{{ paper.ID }}" hidden>{{ paper.rest }}</span>
+              <button class="publication-tldr-toggle" aria-controls="more-{{ paper.ID }}" aria-expanded="false">show more</button>
+            {% endif %}
+          </div>
+          {% endif %}
+          {% if paper.bibtex_show == "true" %}<pre id="bib-{{ paper.ID }}" hidden>{{ paper.citation }}</pre>{% endif %}
+        </div>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

@@ -1,3 +1,23 @@
+# Daehyeop Kim · Django homepage
+
+Run from the repository root in PowerShell with Python 3.14. The first two commands set up the environment once.
+
+~~~powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
+.venv\Scripts\python.exe backend/manage.py runserver
+~~~
+
+Open http://127.0.0.1:8000/ and refresh after saving edits. Use Ctrl+C to stop.
+
+- Edit the introduction in `_pages/about.md`, news in `_news/`, and papers in `_bibliography/papers.bib`.
+- Edit `_pages/research-experience.md`, `_pages/selected-projects.md` and `_pages/education.md` for the other sections.
+- Edit the layout in `web/templates/` and the styles in `assets/home.css`.
+- Run `.venv\Scripts\python.exe backend/manage.py buildsite` to export to `_site/`. The deploy workflow builds on pushes to main.
+- Secondary URLs such as /cv/ and /blog/ use static files in `web/archive/` from gh-pages commit d2d6208. Edits to homepage data affect the homepage only.
+
+## Original al-folio template documentation
+
 # al-folio
 
 <div align="center">

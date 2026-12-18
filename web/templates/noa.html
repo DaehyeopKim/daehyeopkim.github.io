@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOA — Educational VR Puzzle Game · Daehyeop Kim</title>
+  <meta name="description" content="Explore the three puzzle rooms of NOA, a Quest 3 escape game about optics, rendering, and 3D reconstruction.">
+  <link rel="canonical" href="https://daehyeopkim.github.io/projects/noa/">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/noa.css">
+  <script src="/assets/noa.js" defer></script>
+</head>
+<body>
+<main class="post">
+  <a href="/#projects">← Projects</a>
+  <header class="post-header">
+    <h1 class="post-title">NOA — Educational VR Puzzle Game</h1>
+    <p class="desc">Room &amp; Narrative Design · Seoul National University · Sep–Dec 2026</p>
+  </header>
+  <p>You wake up in Eden, a virtual paradise, with no memory of who you are. A small robot called NOA teaches you how to move and grab objects. When you eat the first fruit from the garden tree, you remember something about your guide. You built it.</p>
+  <video controls playsinline preload="none" poster="/assets/img/noa/title.jpg" aria-label="NOA trailer and gameplay demonstration" width="1280" height="720">
+    <source src="/assets/video/noa-trailer.mp4" type="video/mp4">
+    <a href="/assets/video/noa-trailer.mp4">Watch the trailer</a>
+  </video>
+  <section class="home-sections">
+    <h2>Game structure</h2>
+    <p>Eden’s garden serves as the central lobby. Three doors branch out to LILITH, URIM, and OPHANNIM. After each room, you return to the garden to recover another memory. Once all three rooms are clear, the story concludes in the lobby.</p>
+    <figure class="noa-map">
+      <img src="/assets/img/noa/eden-map.png" width="1920" height="1080" loading="lazy" alt="Overhead map of Eden. The central garden connects to LILITH at the pier on the left, URIM behind the waterfall at the upper right, and OPHANNIM on the rooftop at the lower right.">
+      <button class="map-room map-lilith" type="button" data-room="lilith" aria-expanded="false" aria-controls="room-preview"><span>LILITH</span></button>
+      <button class="map-room map-urim" type="button" data-room="urim" aria-expanded="false" aria-controls="room-preview"><span>URIM</span></button>
+      <button class="map-room map-ophannim" type="button" data-room="ophannim" aria-expanded="false" aria-controls="room-preview"><span>OPHANNIM</span></button>
+      <span class="map-lobby" aria-hidden="true">Lobby</span>
+      <div class="room-preview" id="room-preview" aria-live="polite" hidden></div>
+    </figure>
+    <template id="lilith">
+      <img src="/assets/img/noa/p_lilith.jpg" alt="A suspended projector in the dimly lit LILITH workshop" loading="lazy">
+      <h3>LILITH · Optics</h3>
+      <p>At the end of the pier, a door leads into a dark workshop. Slide a picture of a key into a magic lantern. The lens flips the image, and moving it changes the focus. Can you make the key fit the keyhole on the wall?</p>
+    </template>
+    <template id="urim">
+      <img src="/assets/img/noa/p_urim.jpg" alt="Empty picture frames and a brass mechanism in the URIM gallery" loading="lazy">
+      <h3>URIM · Rendering</h3>
+      <p>Behind the waterfall lies a gallery whose paintings have vanished. Fragments painted on separate pillars form a door from just the right viewpoint. Further inside, turn two rings to aim a mirror at a lock. The order of the rotations changes where the sunlight lands.</p>
+    </template>
+    <template id="ophannim">
+      <img src="/assets/img/noa/p_ophannim.jpg" alt="The many camera positions around the OPHANNIM capture dome" loading="lazy">
+      <h3>OPHANNIM · 3D reconstruction</h3>
+      <p>The rooftop door opens into a motion capture studio. One camera tells you which direction a wrist was in, but how far away was it? Compare two views and find the sphere where their sightlines intersect.</p>
+    </template>
+  </section>
+</main>
+</body>
+</html>

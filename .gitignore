@@ -20,4 +20,4 @@ vendor
 __pycache__/
 *.pyc
 
-CV
+/CV
