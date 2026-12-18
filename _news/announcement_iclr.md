@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-"[KF-SPINN: Separable Physics-informed Neural Networks for Kinetic-Fluid regimes](https://openreview.net/forum?id=1oYdPNHXF3)" accepted at ICLR 2027.
+"KF-SPINN: Separable Physics-informed Neural Networks for Kinetic-Fluid regimes" accepted at [ICLR 2027](https://iclr.cc/).

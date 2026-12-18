@@ -23,7 +23,7 @@ nav_order: 5
   </li>
   <li>
     <p class="experience-role">
-      <strong><a href="/projects/noa/">NOA</a></strong>
+      <strong><a href="/projects/noa/"><span class="noa-project-icon" aria-hidden="true"></span>NOA</a></strong>
       <span class="experience-meta">Room &amp; Narrative Design, Seoul, Sep–Dec 2026</span>
     </p>
     <p class="experience-note">Co-developed an educational VR puzzle game for Meta Quest 3. Designed puzzles for the 3D reconstruction room, developed the storyline, and wrote narration that connects the puzzles to concepts from SNU VR course.</p>

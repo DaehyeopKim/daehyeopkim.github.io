@@ -433,6 +433,15 @@ article > .profile .more-info p {
   top: 0;
 }
 
+.noa-project-icon {
+  display: inline-block;
+  width: 26px;
+  height: 21px;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  background: url("/assets/img/noa/project-icon.png") center / contain no-repeat;
+}
+
 .experience-role strong {
   font-weight: 600;
 }
