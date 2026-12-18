@@ -2,11 +2,11 @@
 
 Run from the repository root in PowerShell with Python 3.14. The first two commands set up the environment once.
 
-~~~powershell
+```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r backend/requirements.txt
 .venv\Scripts\python.exe backend/manage.py runserver
-~~~
+```
 
 Open http://127.0.0.1:8000/ and refresh after saving edits. Use Ctrl+C to stop.
 
@@ -71,6 +71,8 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 
 <!--ts-->
 
+- [Daehyeop Kim · Django homepage](#daehyeop-kim--django-homepage)
+  - [Original al-folio template documentation](#original-al-folio-template-documentation)
 - [al-folio](#al-folio)
   - [Getting started](#getting-started)
   - [Table Of Contents](#table-of-contents)
