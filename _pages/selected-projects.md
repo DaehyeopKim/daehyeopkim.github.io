@@ -26,7 +26,7 @@ nav_order: 5
       <strong><a href="/projects/noa/"><span class="noa-project-icon" aria-hidden="true"></span>NOA</a></strong>
       <span class="experience-meta">Room &amp; Narrative Design, Seoul, Sep 2026–Dec 2026</span>
     </p>
-    <p class="experience-note">Co-developed an educational VR puzzle game for Meta Quest 3. Designed puzzles for the 3D reconstruction room, developed the storyline, and wrote narration that connects the puzzles to concepts from SNU VR course.</p>
+    <p class="experience-note">Co-developed an educational VR puzzle game for Meta Quest 3 in SNU’s VR course and wrote its story and narration. I built OPHANNIM, the 3D reconstruction room, and modeled the Panoptic Studio dome inside it. <a href="https://jhugestar.github.io/" target="_blank" rel="noopener noreferrer">Prof. Hanbyul Joo</a> featured my dome model on the <a href="https://jhugestar.github.io/panoptic-studio/dome/" target="_blank" rel="noopener noreferrer">Panoptic Studio website</a>.</p>
     <p class="experience-team">
       *Coworkers: Wonjun Choi, HeeGyeong Song,
       <a href="https://www.linkedin.com/in/seongyeop-kim-061b432b4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">Seongyeop Kim</a>
