@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Undergraduate Researcher in Machine Learning and Scientific Computing Lab @ Seoul National University
+subtitle: Undergraduate Researcher at the Machine Learning and Scientific Computing Lab, Seoul National University
 
 profile:
   align: right
@@ -26,15 +26,14 @@ latest_posts:
   limit: 3
 ---
 <p>
-  I am an undergraduate student at <a href="https://en.snu.ac.kr/" target="_blank" rel="noopener noreferrer">Seoul National University</a> (College of Liberal Studies),<br>
+  I am an undergraduate student at <a href="https://en.snu.ac.kr/" target="_blank" rel="noopener noreferrer">Seoul National University</a> (College of Liberal Studies),
   majoring in both <a href="https://cse.snu.ac.kr/" target="_blank" rel="noopener noreferrer">Computer Science and Engineering</a> and <a href="https://www.math.snu.ac.kr/" target="_blank" rel="noopener noreferrer">Mathematical Sciences</a>.
 </p>
 
 <p class="research-interests">
-  My research focuses on accurate and efficient simulation, forecasting, and state estimation of
-  <strong>kinetic systems using ML/DL</strong>. In particular, I am interested in
-  <strong>physics-informed machine learning</strong> and
-  <strong>learning dynamics in low-dimensional latent spaces</strong>.
+  My research focuses on the <strong>modeling, prediction, and state estimation of kinetic systems</strong>
+  through scientific machine learning. I am particularly interested in <strong>physics-informed learning</strong>,
+  <strong>efficient representations</strong>, and <strong>surrogate modeling</strong>.
 </p>
 
 <p class="profile-links">

@@ -59,6 +59,6 @@ def homepage(request):
         "news": news[:about["announcements"]["limit"]],
         "papers": list(publications()),
         "sections": [page(pages / name) for name in (
-            "research-experience.md", "selected-projects.md", "education.md",
+            "research-experience.md", "selected-projects.md", "education.md", "activities.md",
         )],
     })

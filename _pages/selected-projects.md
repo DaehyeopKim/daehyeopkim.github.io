@@ -10,12 +10,19 @@ nav_order: 5
 <ul class="experience-list">
   <li>
     <p class="experience-role">
+      <strong><a href="https://fluids-challenge.engin.umich.edu/" target="_blank" rel="noopener noreferrer">Data-Driven Reduced-Complexity Modeling of Fluid Flows</a></strong>
+      <span class="experience-meta">University of Michigan Community Challenge, Sep 2026–Present</span>
+    </p>
+    <p class="experience-note">Estimating downstream velocities in a turbulent jet from sparse sensor data and reconstructing velocity fields from wall shear stress measurements.</p>
+  </li>
+  <li>
+    <p class="experience-role">
       <strong><a href="https://github.com/snuhcs-course/swpp-2026-project-team-12" target="_blank" rel="noopener noreferrer">
         <img class="talkdock-icon" src="/assets/img/talkdock.png" alt="" width="24" height="24">TalkDock
       </a></strong>
-      <span class="experience-meta">Backend Lead, Seoul, Sep 2026–Dec 2027</span>
+      <span class="experience-meta">Backend Lead, Seoul, Sep 2026–Dec 2026</span>
     </p>
-    <p class="experience-note">Developing an AI-assisted family communication app to bridge generational divides through shared memories. Leading backend development and deployment, customizing Graphiti for a temporally evolving family knowledge graph, and designing workers to reduce response latency.</p>
+    <p class="experience-note">Led backend development and deployment for an AI-assisted family communication app. Customized Graphiti to track family memories over time and reduced response latency and token usage.</p>
     <p class="experience-team">
       *Coworkers: <a href="https://jangha-lee.github.io/" target="_blank" rel="noopener noreferrer">Jangha Lee</a>,
       <a href="https://junhaham.github.io/" target="_blank" rel="noopener noreferrer">Junha Ham</a>, Jeongah Hong
